@@ -12,6 +12,8 @@ non_decreasing_subarray = {a1 , a2 , a3} where a1 <= a2 <= a3 increasing order.
 case1: a = {6,4,2,1}
 subarray = {6,4,2,1}
 reverse_subarray = {1,2,4,6} 
+
+
 yes
 
 if k = 2 i have the power to make any element move from pos to desired position.
