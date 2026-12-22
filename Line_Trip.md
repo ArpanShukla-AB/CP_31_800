@@ -8,3 +8,5 @@ a = {1,,2,5}
 
 0----1---2----5----7
 c = 4 capacity
+
+The maximum of the distances is the minimum capacity
